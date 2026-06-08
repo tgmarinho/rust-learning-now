@@ -1,0 +1,25 @@
+# Artefatos de compilação do Rust/Cargo
+# (pesados e descartáveis — recriados com `cargo build`)
+target/
+**/target/
+
+# Binários soltos gerados por `rustc src/main.rs` direto.
+# Prefira sempre `cargo run` (o executável vai pra target/, que já é ignorado).
+**/main
+!**/main.rs
+!**/src/main/
+*.dSYM/
+
+# Backups de arquivos gerados por algumas ferramentas
+**/*.rs.bk
+
+# Arquivo de símbolos de debug (Windows)
+*.pdb
+
+# macOS
+.DS_Store
+
+# Editores / IDEs
+.idea/
+.vscode/
+*.swp
