@@ -1,52 +1,52 @@
 # 🦀 rust-learning-now
 
-Repositório pessoal do **Thiago** aprendendo **Rust do zero** — partindo de nunca ter escrito uma linha de Rust.
+Thiago's personal repository for **learning Rust from scratch** — starting from never having written a single line of Rust.
 
-## 🎯 Filosofia de aprendizado
+## 🎯 Learning philosophy
 
-> **A IA explica e questiona. Eu escrevo o código.**
+> **The AI explains and questions. I write the code.**
 
-O objetivo é aprender **de verdade**, evitando a "ilusão de aprendizado" de ter a IA escrevendo tudo.
-Por isso o agente atua como **tutor socrático**: dá o *o quê* (conceitos, dicas, tradução de erros do
-compilador) e nunca entrega código Rust pronto — quem digita sou eu.
+The goal is to learn **for real**, avoiding the "illusion of learning" that comes from having the AI write everything.
+That's why the agent acts as a **Socratic tutor**: it provides the *what* (concepts, hints, compiler-error
+translation) and never hands over ready-made Rust code — I'm the one typing it.
 
-Detalhes do método em [`AGENTS.md`](./AGENTS.md) / [`CLAUDE.md`](./CLAUDE.md).
+Method details in [`AGENTS.md`](./AGENTS.md) / [`CLAUDE.md`](./CLAUDE.md).
 
-## 📁 Estrutura
+## 📁 Structure
 
 ```
 .
-├── docs/                 # anotações de aprendizado (1 arquivo por projeto + índice)
-│   ├── index.md          # mapa geral + glossário de conceitos
+├── docs/                 # learning notes (1 file per project + index)
+│   ├── index.md          # overview map + concept glossary
 │   └── zero-hello-word.md
-├── zero-helloworld/      # projeto 0 — primeiro "Hello, world!"
-├── AGENTS.md             # método de tutoria (padrão multi-agente)
-├── CLAUDE.md             # idem, para o Claude Code
+├── zero-helloworld/      # project 0 — first "Hello, world!"
+├── AGENTS.md             # tutoring method (multi-agent standard)
+├── CLAUDE.md             # same, for Claude Code
 └── README.md
 ```
 
-Cada projeto é um pacote Cargo independente. Os nomes seguem `numero-por-extenso-tema`
-(ex.: `zero-helloworld`) porque **nome de pacote Rust não pode começar com dígito**.
+Each project is an independent Cargo package. Names follow `number-in-words-topic`
+(e.g. `zero-helloworld`) because **a Rust package name cannot start with a digit**.
 
-## ▶️ Como rodar um projeto
+## ▶️ How to run a project
 
 ```bash
 cd zero-helloworld
-cargo run        # compila e executa
+cargo run        # compiles and runs
 ```
 
-> Sempre use `cargo run` (não `rustc` direto) — o executável vai para `target/`, que é ignorado pelo git.
+> Always use `cargo run` (not `rustc` directly) — the executable goes to `target/`, which is git-ignored.
 
-## 📚 Progresso
+## 📚 Progress
 
-| # | Projeto | Status | Conceitos |
-|---|---------|--------|-----------|
-| 0 | `zero-helloworld` | ✅ | cargo, `fn main`, macros, `print!`/`println!`, placeholders `{}`, `;` |
+| # | Project | Status | Concepts |
+|---|---------|--------|----------|
+| 0 | `zero-helloworld` | ✅ | cargo, `fn main`, macros, `print!`/`println!`, `{}` placeholders, `;` |
 
-Próximo: **Capítulo 2 do [Rust Book](https://doc.rust-lang.org/book/)** — "Adivinhe o número".
+Next: **Chapter 2 of the [Rust Book](https://doc.rust-lang.org/book/)** — "Guessing Game".
 
-## 🔗 Recursos
+## 🔗 Resources
 
-- [The Rust Book (oficial)](https://doc.rust-lang.org/book/) — recurso principal
-- [Rustlings](https://github.com/rust-lang/rustlings) — exercícios práticos
+- [The Rust Book (official)](https://doc.rust-lang.org/book/) — main resource
+- [Rustlings](https://github.com/rust-lang/rustlings) — hands-on exercises
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
